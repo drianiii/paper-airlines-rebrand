@@ -22,4 +22,4 @@ You are welcome to download and use this software for personal, non-commercial p
 
 
 # Link to Netlify site:
-[Paper Airlines](paper-airlines.netlify.app)
+[Paper Airlines](https://paper-airlines-rebrand.netlify.app)
