@@ -13,7 +13,6 @@ const About = () => {
     <h2>Our Team</h2>
     <ul>
       <li><strong>Drian Baralija</strong> - CEO (Chief Executive Officer and Founder), CDO (Chief Development Officer), CBDO (Chief Brand Design Officer), CTO (Chief Technology Officer) and CMO (Chief Marketing Officer)</li>
-      <li><strong>Jonah Labus</strong> - CDO (Chief Design Officer) and COO (Chief Operating Officer)</li>
     </ul>
 
     </div>
