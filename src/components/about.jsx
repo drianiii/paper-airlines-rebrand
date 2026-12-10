@@ -8,7 +8,7 @@ const About = () => {
       <h2>Our Mission</h2>
       <p>Our mission is to provide safe, reliable, and comfortable air travel experiences that connect people and places around the world. We are committed to sustainability and innovation in all aspects of our operations.</p>
       <h2>Our Founder</h2>
-      <p>Our Founder, Drian Baralija, who is our CEO, established Paper Airlines with a vision to revolutionize air travel by prioritizing customer satisfaction and environmental responsibility. He also has a background in software development and has developed all of our software, including this website. Jonah Labus, who is Chief Operating Officer, brings his expertise in design and operations to drive our company forward and helps our CEO.</p>
+      <p>Our Founder, Drian Baralija, who is our CEO, established Paper Airlines with a vision to revolutionize air travel by prioritizing customer satisfaction and environmental responsibility. He also has a background in software development and has developed all of our software, including this website.</p>
 
     <h2>Our Team</h2>
     <ul>
